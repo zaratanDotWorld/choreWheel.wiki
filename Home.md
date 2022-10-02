@@ -1,6 +1,14 @@
 Welcome to the mirror wiki!
 
-## Practices
+## Modules
+
+[[ Chores ]]
+
+[[ Hearts ]]
+
+[[ Things ]]
+
+## Other Practices
 
 [[Recruitment]]
 
