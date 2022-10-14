@@ -1,4 +1,12 @@
-Welcome to the mirror wiki!
+Welcome to the Mirror wiki!
+
+## Practices
+
+[[Monthly Circle]]
+
+[[Conflict Resolution]]
+
+[[Recruitment]]
 
 ## Modules
 
@@ -7,11 +15,3 @@ Welcome to the mirror wiki!
 [[ Hearts ]]
 
 [[ Things ]]
-
-## Other Practices
-
-[[Recruitment]]
-
-[[Monthly Circle]]
-
-[[Conflict Resolution]]
