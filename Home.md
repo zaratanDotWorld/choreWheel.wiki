@@ -8,8 +8,8 @@ Welcome to the Mirror wiki! This is the main documentation of the various **mech
 
 ## Mechanisms
 
-[[ Chores ]]
+[[ Chores ]] 🧤 
 
-[[ Hearts ]]
+[[ Hearts ]] ❤️ 
 
-[[ Things ]]
+[[ Things ]] 🛒 
