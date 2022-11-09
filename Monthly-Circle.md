@@ -4,7 +4,7 @@ The **monthly circle** is a simple and accessible practice used to pro-actively 
 
 The circle is led by a different resident every month, and takes place over dinner, which is organized by the resident leading the circle.
 
-1. First, residents go around in a circle sharing personal **roses and thorns** for the month -- things which went well for them, and things which did not.
+1. First, residents go around in a circle sharing personal **roses, thorns, and buds** for the month -- things which went well for them, things which did not, and things they are looking forward to in the future.
 
 2. Then, residents go around in a circle sharing **positive things** which happened in the house and among the residents.
 
