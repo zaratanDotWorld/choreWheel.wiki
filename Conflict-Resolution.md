@@ -1,3 +1,5 @@
+Long excerpt from Frederic Laloux's _Reinventing Organizations_:
+
 > Several other organizations in this research rely on virtually identical conflict resolution mechanisms: **first a one-on-one discussion, then mediation by a trusted peer, and finally mediation by a panel.**
 
 > At first, I was struck by what seemed like an extraordinary coincidence. Before engaging in this research, I had never encountered a company with an explicit conflict resolution mechanism, and here I stumbled upon several organizations that had come up with virtually identical processes. In discussions with people at Morning Star, I came to understand that this process is about more than simply managing the occasional workplace conflict. **Conflict resolution is a foundational piece in the puzzle of interlocking self-management practices.** It is the mechanism through which peers hold each other to account for their mutual commitments.
@@ -6,12 +8,12 @@
 
 > Freedom and responsibility are two sides of the same coin — you can't have one without the other (at least not for long). Holding colleagues accountable to their commitment can feel uncomfortable. A clearly outlined conflict resolution process helps people confront each other when needed.
 
-> — Frederic Laloux, _Reinventing Organizations_
+***
 
-Mirror provides the [[Hearts]] module for resolving behavioral issues at the house level. Ideally, however, most conflicts never reach the point of requiring a full house decision. To keep conflicts from escalating, the following process should be used (ideas drawn from [this book](https://www.amazon.com/Reinventing-Organizations-Frederic-Laloux/dp/2960133501)).
+The [[Hearts]] module exists to formally resolve behavioral disputes. Ideally, however, most conflicts never reach the point of requiring a full house decision. To keep conflicts from escalating, the following process should be used (ideas drawn from [this book](https://www.amazon.com/Reinventing-Organizations-Frederic-Laloux/dp/2960133501)).
 
 1. First, the two residents having conflict should attempt to resolve the issue amongst themselves.
 
 2. If  the two residents are unable to resolve the issue, they should recruit a third resident to serve as an impartial mediator to the dispute.
 
-3. If the three residents are unable to resolve the issue, then a challenge should be issued via Hearts to resolve the dispute in favor of one of the parties.
+3. If the three residents are unable to resolve the issue, then a challenge should be issued via [[Hearts]] to resolve the dispute in favor of one of the parties.
