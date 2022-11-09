@@ -2,9 +2,9 @@ Welcome to the Mirror wiki! This is the main documentation of the various **mech
 
 ## Practices
 
-[[Monthly Circle]]
-
 [[Conflict Resolution]]
+
+[[Monthly Circle]]
 
 ## Mechanisms
 
