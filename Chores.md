@@ -1,0 +1,43 @@
+# Introduction
+
+A clean and organized house is a shared resource. We all consume that resource as a part of our day-to-day, and we all play a part in ensuring that resource is renewed. We all make messes, and we all help clean them up.
+
+It is tempting to shy away from structure, and rely on spontaneous generosity. But spontaneous generosity never lasts, and a few people, usually women, end up doing most of the work. Alternatives, like chore wheels or schedules, have their own drawbacks.
+
+Chores is an accountability tool, used to help structure individual contributions to the preservation of house-as-a-resource. Chores is designed with two goals in mind: first, to ensure an even distribution of domestic labor; second, to give people as much freedom and autonomy as possible in how they meet their obligations.
+
+# Functionality
+
+The core concept of Chores is, unsurprisingly, chores. Every house creates a list of chores that they need done. The key idea is that chores aren't done on a schedule, but rather "whenever necessary", as determined by the residents. Chores are worth points, and the amount of points a chore is worth goes up the longer the chore goes undone (in most cases, the longer it's been, the bigger the job gets). **Everyone in the house needs to earn a certain number of points, about 100 per month. Over the course of the month, all the chores (collectively) gain about 100 points per person.** So, everyone does the chores they think are worth their time. The result is a continuous process of domestic renewal.
+
+Here is the beautiful push & pull: everyone would rather do a chore for more points, but if we wait too long, we'll get scooped. So we independently make choices about what to do, and when, and how, based on the ever-changing situation on the ground. Doing chores bit-by-bit over several weeks? Have fun. Waiting until the last day? Good luck. Doing 3 hard chores for 30 points a pop? Go nuts. Doing 20 easy chores for 5 points each? Why not. It all works.
+
+## Claims
+
+When someone does a chore, they "claim" the points that chore is worth at that moment. The claim is then posted publicly, and other residents can verify that the claim was made honestly. A minimum of **two endorsements** are needed for the claim to succeed, equivalent to having someone "sign off" on your chore. It is _not expected_ that the entire house will verify every chore. Rather, the person claiming the chore should ensure that at least one other person has verified their work.
+
+In the unlikely scenario that someone lies about doing a chore (or does an extremely poor job), the rest of the residents may negate the claim, returning the points to the chore and allowing someone else to do the job properly.
+
+After a chore is claimed, that chore's value returns to 0, and begins accumulating points.
+
+## Speeds
+
+The **total amount** of points per month is fixed, at about 100 points per resident. Those points are distributed continuously over the course of the month. In a 10-person house and a 30-day month, that works out to about **33 points per day** in total. That number can't be changed, as it ensures that chores are done over the entire course of the month. (Imagine everyone getting to 100 points during the first week -- the house would be a mess for the rest of the month!). However, those 33 points are divided among the chores in different ways, depending on that chore's "speed".
+
+A high-speed chore gets points faster than a low-speed chore, ostensibly because it needs to be done more often. For example, the kitchen might need to be cleaned daily, while the backyard may need to be cleaned only once a week. So, the kitchen chores should be higher-speed than the yard chores, getting perhaps 5 points per day instead of 2. The only rule is that for one chore to get faster, another one has to get slower.
+
+Chore speeds are determined collectively. Everyone in the house can unilaterally decide to increase the speed of one chore and decrease the speed of another, which is nice because there's no need to vote on whether a chore should be fast or slow: everyone decided for themselves. Chore speeds are also interrelated: if you make a chore faster than _many_ chores, the effect will be bigger than if you make the chore faster than only one other chore. Further, if you make a chore faster than an already-fast chore, the effect will be bigger than if you make a chore faster than a chore that's already pretty slow.
+
+There's more happening behind the scenes, but it's not important for your day-to-day. If you want to get into the nuts and bolts, go [here](https://colony.io/budgetbox.pdf).
+
+## Gifts
+
+Not every useful piece of work around the house can be express as a recurring chore. Things happen randomly, and spontaneously, and it's valuable to be able to recognize those things. As mentioned above, the total amount of points per month is fixed, but there's no reason we can't give other people points that _we ourselves have earned_. Enter the "chore gift".
+
+After you've claimed a chore and gotten points, you can gift those points to someone else in recognition of a useful contribution that they've made. It's your choice who to gift and why and how much, since you're the one who earned those points in the first place.
+
+For boring reasons, you can only gift up to the value of your last claim (and if that claim is denied, the gifts are nullified also).
+
+## Breaks
+
+The point of Chores is to help us clean up our own messes. If we're out of town, we aren't making a mess, and so we shouldn't owe as many points. Anyone who goes out of town for at least **3 days** can take a break, and they'll owe less points for that month (also, there will be fewer points given to chores on the days that they're gone). It's as simple as that.
