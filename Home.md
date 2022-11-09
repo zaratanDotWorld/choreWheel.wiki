@@ -8,7 +8,7 @@ Welcome to the Mirror wiki! This is the main documentation of the various mechan
 
 [[Recruitment]]
 
-## Modules
+## Mechanisms
 
 [[ Chores ]]
 
