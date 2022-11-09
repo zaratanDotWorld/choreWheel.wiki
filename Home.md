@@ -6,8 +6,6 @@ Welcome to the Mirror wiki! This is the main documentation of the various **mech
 
 [[Conflict Resolution]]
 
-[[Recruitment]]
-
 ## Mechanisms
 
 [[ Chores ]]
