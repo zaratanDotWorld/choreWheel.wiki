@@ -2,7 +2,7 @@
 
 A clean and organized house is a shared resource. We all consume that resource as a part of our day-to-day, and we all play a part in ensuring that resource is renewed. We all make messes, and we all help clean them up.
 
-It is tempting to shy away from structure, and rely on spontaneous generosity. But spontaneous generosity never lasts, and a few people, usually women, end up doing most of the work. Alternatives, like chore wheels or schedules, have their own drawbacks.
+It is tempting to shy away from structure, and rely on spontaneous generosity. But spontaneous generosity never lasts, and a few people, usually women, end up doing most of the work. Alternatives, like chore wheels or schedules, have their own drawbacks. Cameras and cleaners have their place, but are expensive and can create a weird vibe.
 
 Chores is an organizational tool, used to help structure individual contributions to the preservation of house-as-a-resource. Chores is designed with two goals in mind: first, to ensure an even distribution of domestic labor; second, to give people as much freedom and autonomy as possible in how they meet their obligations.
 
