@@ -2,7 +2,9 @@ This is the main documentation of the various **mechanisms**, as well as some no
 
 ## Practices
 
-👩‍⚖️ [[Conflict Resolution]]
+📜 [[Mutual Commitments]]
+
+⚖️ [[Conflict Resolution]]
 
 🔄 [[Monthly Circle]]
 
