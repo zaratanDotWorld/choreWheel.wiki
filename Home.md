@@ -6,7 +6,7 @@ This is the main documentation of the various **mechanisms**, as well as some no
 
 ⚖️ [[Conflict Resolution]]
 
-🔄 [[Monthly Circle]]
+🔄 [[House Circle]]
 
 ## Mechanisms
 
