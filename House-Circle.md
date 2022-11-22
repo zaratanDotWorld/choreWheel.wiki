@@ -1,6 +1,6 @@
 > Ostrom’s [seminal work](https://en.wikipedia.org/wiki/Elinor_Ostrom) on shared governance (i.e. self-governance) demonstrated that effective regulatory systems often include educational, co-managerial, rehabilitative, and participatory decision-making components designed to maintain positive, long-term relationships. — Daniel DeCaro
 
-The **monthly circle** is a simple and accessible practice used to pro-actively cultivate shared bonds among the residents of a house, and to better equip the residents to navigate the conflicts and differences of opinion which will inevitably arise.
+The **house circle** is a simple and accessible practice used to pro-actively cultivate shared bonds among the residents of a house, and to better equip the residents to navigate the conflicts and differences of opinion which will inevitably arise.
 
 The circle is led by a different resident every month, and takes place over dinner, which is organized by the resident leading the circle.
 
