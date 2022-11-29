@@ -17,3 +17,13 @@ The [[Hearts]] module exists to formally resolve behavioral disputes. Ideally, h
 2. If  the two residents are unable to resolve the issue, they should recruit a third resident to serve as an impartial mediator to the dispute.
 
 3. If the three residents are unable to resolve the issue, then a challenge should be issued via [[Hearts]] to resolve the dispute in favor of one of the parties.
+
+### Tips & Tricks
+
+- **Focus on the behavior, not on the person**
+
+Making it about the behavior will allow everyone to view the situation with some emotional distance, making it much more likely all parties will be able to reach a compromise. When people feel attacked, it will be much harder for them to accommodate your request.
+
+- **Wait a few days**
+
+If you approach someone immediately after seeing / hearing a problematic behavior, you are much more likely to approach the interaction with a hostile tone (even if this is not your intention). If you see a problematic behavior, unless it is truly urgent, best to wait a few days to consider the best time & place to raise the issue.
