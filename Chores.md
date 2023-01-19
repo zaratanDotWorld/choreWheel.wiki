@@ -41,3 +41,10 @@ For boring reasons, you can only gift up to the value of your last claim (and if
 ## Breaks
 
 The point of Chores is to help us clean up our own messes. If we're out of town, we aren't making a mess, and so we shouldn't owe as many points. Anyone who goes out of town for at least **3 days** can take a break, and they'll owe less points for that month (also, there will be fewer points given to chores on the days that they're gone). It's as simple as that.
+
+# Case Studies
+
+- A house finds that the `Dishes` chore is under-valued relative to the frequency with which they need to be done, so they increase the speed of `Dishes`, which routes more points to the chore. This helps, but people also become more comfortable leaving dishes in the sink. At a house circle, the house discusses a norm of "mostly" cleaning dishes -- not a hard rule, but an expectation that if time and space allows, people should clean dishes as they go. As a result, there are fewer dishes in the sink, and the dishes that do collect are cleaned quickly by residents who feel fairly compensated. A mix of an increase in points, plus a cultural norm, creates an optimal result.
+
+- A house adds a `Curb Trash` chore to take the trash to the curb on Monday nights. The trash goes out, but as the chore can only be done once a week, it ends up consistently over-valued, creating conflict as residents compete for the opportunity. The house re-defines the chore as `Trash Takeout`, which consists of either taking the trash to the curb, **or** emptying the kitchen & bathroom trash bins. Now the chore can be done at any time, leading to a better flow of trash throughout the week, while avoiding an over-valuing.
+
