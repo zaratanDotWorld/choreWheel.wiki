@@ -48,3 +48,5 @@ The point of Chores is to help us clean up our own messes. If we're out of town,
 
 - A house adds a `Curb Trash` chore to take the trash to the curb on Monday nights. The trash goes out, but as the chore can only be done once a week, it ends up consistently over-valued, creating conflict as residents compete for the opportunity. The house re-defines the chore as `Trash Takeout`, which consists of either taking the trash to the curb, **or** emptying the kitchen & bathroom trash bins. Now the chore can be done at any time, leading to a better flow of trash throughout the week, while avoiding an over-valuing.
 
+- The basement floods during a heavy rain. Three housemates work together to help dredge the basement of water, and want recognition for their efforts. There is a chore, `Backyard Tidy`, which has accumulated 60 points, but in the opinion of the house, could easily be skipped. The three housemates claim `Backyard Tidy` and split the points amongst themselves. A temporary suspension of regular rules allows an extraordinary circumstance to be handled smoothly.
+
