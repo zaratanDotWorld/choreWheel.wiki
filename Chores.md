@@ -50,6 +50,28 @@ After you've claimed a chore and gotten points, you can gift those points to som
 
 The point of Chores is to help us clean up our own messes. If we're out of town, we aren't making a mess, and so we shouldn't owe as many points. Anyone who goes out of town for at least **3 days** can take a break, and they'll owe less points for that month (also, there will be fewer points given to chores on the days that they're gone). It's as simple as that.
 
+## Slash Commands
+
+In addition to the home page, Chores comes with a number of "slash commands" which provide some important management functions. Most people will not need to know about these commands to use Chores.
+
+### /chores-channel
+
+The `/chores-channel` command is used by workspace administrators to set the events channel for Chores, which is where app activity is posted and where housemates go to upvote chore claims and proposals. This command takes no arguments, and will set the events channel to the channel in which the command is invoked.
+
+Note: A channel **must** be set for the app to work.
+
+### /chores-sync
+
+The `/chores-sync` command will update the app with the current active users in the workspace, adding any new users and removing any who have been deactivated. Keeping the Chores app synchronized with the workspace is important, as the number of active users determines the total amounts of points issued as well as the minimum number of upvotes needed for proposals to pass.
+
+### /chores-exempt
+
+The `/chores-exempt` command is used to mark certain users as "exempt" from chores, i.e. to indicate that someone in the workspace is not actively present in the house and should not be considered for the purposes of issuing points and voting. In the past this has been used to exempt someone who took a four-month leave of absence, and to exempt an admin account belonging to someone not living in the house.
+
+This command takes the following arguments:
+
+- `list`, `yes`, or `no`, indicating the action. The `list` option will return all users currently exempt. The `yes` or `no` option, followed by a space-separated list of usernames, will either exempt (if yes) or unexempt (if no) the listed users. For example, `/chores-exempt yes @anna` will exempt Anna, while `/chores-exempt no @joseph @eric` will unnexempt Joe and Eric.
+
 # Case Studies
 
 - A house finds that the `Dishes` chore is under-valued relative to the frequency with which they need to be done, so they increase the speed of `Dishes`, which routes more points to the chore. This helps, but people also become more comfortable leaving dishes in the sink. At a house circle, the house discusses a norm of "mostly" cleaning dishes -- not a hard rule, but an expectation that if time and space allows, people should clean dishes as they go. As a result, there are fewer dishes in the sink, and the dishes that do collect are cleaned quickly by residents who feel fairly compensated. A mix of an increase in points, plus a cultural norm, creates an optimal result.
