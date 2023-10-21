@@ -52,7 +52,7 @@ The point of Chores is to help us clean up our own messes. If we're out of town,
 
 ## Slash Commands
 
-In addition to the home page, Chores comes with a number of "slash commands" which provide some important management functions. Most people will not need to know about these commands to use Chores.
+In addition to the home page, Chores comes with a number of "slash commands" which provide some important management functions. Most people will not need to know about these commands to use Chores, and only workspace admins can call these functions.
 
 ### /chores-channel
 
